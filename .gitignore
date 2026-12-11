@@ -1,0 +1,8 @@
+node_modules/
+.env
+config/repos.json
+config/users.json
+data/
+logs/
+*.log
+.DS_Store

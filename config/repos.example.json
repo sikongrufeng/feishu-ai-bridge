@@ -1,0 +1,18 @@
+{
+  "aliases": {
+    "api": "backend-api",
+    "web": "frontend-web"
+  },
+  "repos": {
+    "backend-api": {
+      "path": "/path/to/workspace/backend-api",
+      "defaultBranch": "main",
+      "notify": []
+    },
+    "frontend-web": {
+      "path": "/path/to/workspace/frontend-web",
+      "defaultBranch": "main",
+      "notify": []
+    }
+  }
+}

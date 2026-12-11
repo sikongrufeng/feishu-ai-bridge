@@ -1,0 +1,28 @@
+{
+  "name": "feishu-ai-bridge",
+  "version": "1.0.0",
+  "description": "Production-grade Feishu/Lark WebSocket bridge for AI CLI agents (Claude Code, Codex, etc.) with RWLock concurrency, role-based isolation, credential redaction, and streaming cards.",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "ai-agent",
+    "claude-code",
+    "bot",
+    "websocket",
+    "cli-bridge"
+  ],
+  "author": "sikongrufeng",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.77.0",
+    "dotenv": "^17.0.0"
+  }
+}

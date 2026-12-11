@@ -1,0 +1,11 @@
+{
+  "users": [
+    "ou_replace_with_your_open_id"
+  ],
+  "chats": [
+    "oc_replace_with_your_group_chat_id"
+  ],
+  "devs": [
+    "ou_replace_with_admin_open_id"
+  ]
+}
